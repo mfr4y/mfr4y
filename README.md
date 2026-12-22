@@ -1,105 +1,68 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:090979&height=200&section=header&text=Maël%20-%20mfr4y&fontSize=40&fontColor=ffffff&animation=fadeIn" />
-</p>
+# Maël
 
+**Développeur full-stack · Fondateur d'[Ingency](https://ingency.fr) · Étudiant à emlyon business school**
+
+Je développe des applications web et des logiciels depuis 2020, principalement avec React, Next.js et PostgreSQL. Je conçois aussi l'infrastructure qui les héberge.
+
+Lyon, France · [ingency.fr](https://ingency.fr) · [LinkedIn](https://www.linkedin.com/in/mfray/) · [contact@ingency.fr](mailto:contact@ingency.fr)
+
+## Projets
+
+### [Ingency](https://ingency.fr)
+
+Agence de développement web que j'ai fondée, qui conçoit et héberge des projets avec les standards actuels.
+
+- **Défi technique** : mettre en place une infrastructure multi-tenant gérée en Infrastructure as Code pour l'hébergement des projets (playbooks Ansible, RKE2, Rancher, monitoring).
+- **Développement** : Next.js, TypeScript, Drizzle, PostgreSQL
+- **Infrastructure** : Proxmox, Docker Swarm, GHCR, Cloudflare, MikroTik, OPNsense, pfSense, Prometheus, Grafana
+
+### [Ludapp](https://ludapp.fr)
+
+Application Windows qui aide les ludothèques à se numériser : adhérents, événements, jeux de société et collectivités. Elle est construite avec un ludothécaire.
+
+- **Défi technique** : livrer une première application Windows avec Electron et automatiser le déploiement de ses API sur l'infrastructure.
+- **Technologies** : Electron, Next.js, TypeScript, Drizzle, PostgreSQL, Cloudflare, Docker Swarm
+
+## Compétences
+
+| Domaine | Technologies |
+| :-- | :-- |
+| **Langages** | TypeScript, JavaScript, Python, HTML |
+| **Front-end** | React, Next.js, shadcn/ui, React Router, React Query, Three.js, Chart.js |
+| **Back-end** | Node.js, Express, FastAPI, Socket.IO |
+| **Données** | PostgreSQL, MySQL, MariaDB, MongoDB, SQLite, Redis, Prisma, Drizzle, Supabase |
+| **Infrastructure** | Linux, Docker, Ansible, Rancher, Nginx, Cloudflare, Vercel, Raspberry Pi |
+| **CI/CD et monitoring** | GitHub Actions, Prometheus, Grafana |
+| **Outils** | Git, npm, ESLint, Prettier, Figma |
+
+## Formation
+
+- **emlyon business school**
+- **Cisco Networking Academy**
+- En apprentissage actuellement : administration système et DevOps
+
+## Activité GitHub
+
+<details>
+<summary>Afficher les statistiques</summary>
+<br>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=mfr4y&hide_border=true&locale=fr&disable_animations=true&theme=github-dark-blue">
+    <img src="https://streak-stats.demolab.com?user=mfr4y&hide_border=true&locale=fr&disable_animations=true" alt="Série de contributions GitHub de mfr4y">
+  </picture>
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mfr4y/mfr4y/master/github-metrics.svg" alt="Statistiques du compte GitHub mfr4y">
+</p>
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github.com/mfr4y/mfr4y/raw/output/snake-game-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://github.com/mfr4y/mfr4y/raw/output/snake-game.svg">
-    <img src="https://github.com/mfr4y/mfr4y/raw/output/snake-game.svg" alt="snake animation">
+    <img src="https://github.com/mfr4y/mfr4y/raw/output/snake-game.svg" alt="Calendrier de contributions animé de mfr4y">
   </picture>
 </p>
-
-<h1 align="center">Hi 👋, I'm Maël</h1>
-<h3 align="center">Développeur depuis 2020</h3>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mfr4y&label=Profile%20views&color=0e75b6&style=flat" />
-  <img src="https://img.shields.io/github/followers/mfr4y?label=Followers&style=flat&color=0e75b6" />
-</p>
-
-<p align="center">
-  <img src="https://github-trophies.vercel.app/?username=mfr4y&theme=darkhub&no-frame=true&margin-w=10&no-bg=true" />
-</p>
-
+</details>
 
 ---
 
-### À propos de moi
-
-- Je travaille actuellement chez **Ingency** (Agence de développement)
-- Ma stack principale : **React / Next.js / shadcn/ui / PostgreSQL**
-- J'apprends actuellement : **Sysadmin & DevOps**
-- Je suis en formation : **emlyon business school** et **Cisco Networking Academy**
-<p align="left">
-  <a href="https://discord.com" target="_blank">
-    <img src="https://lanyard.websiddu.dev/api/badge/736587848601305118?theme=dark&bg=0e75b6" />
-  </a>
-</p>
-
----
-
-### Projets en cours
-
-#### [Ingency](https://ingency.fr)
-> Ingency est une agence de développement web visant à grandir avec les standards actuels
-- **Tech Stack** : Next.js, TypeScript, Drizzle, PostgreSQL, Cloudflare, Proxmox, Docker Swarm, Mikrotik, Prometheus, Grafana, ghcr, OPNSense & pfSense
-- **Challenge** : Implémentation d'une infrastructure adaptée et gestion multi-tenant avec IaS pour l'hébergement rattaché à Ingency (playbook ansible, rke2, rancher, monitoring, ...)
-
-#### [Ludapp](https://ludapp.ingency.fr)
-> Ludapp est une application windows permettant aux ludothèques de facilement se numériser avec la gestion d'adhérents, d'événements, de jeux de sociétés ou encore des collectivités, construit avec un ludothécaire
-- **Tech Stack** : Electron, Next.js, TypeScript, Drizzle, PostgreSQL, Cloudflare, Docker Swarm
-- **Challenge** : Implémenter une première application windows avec Electron et une gestion via déploiement automatique d'APIs sur une infrastructure.
-
----
-
-### Stack & outils
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,py,html,js,react,nextjs,nodejs,express,fastapi,cloudflare,vercel,nginx,redis,docker,ansible" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,prisma,supabase,sqlite,git,githubactions,grafana,prometheus,raspberrypi,figma,npm,linux,php,threejs" />
-  <br/><br/>
-  <img src="https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white" />
-  <img src="https://img.shields.io/badge/React_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white" />
-  <img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white" />
-  <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" />
-  <img src="https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white" />
-  <img src="https://img.shields.io/badge/Prettier-F7B93E?style=for-the-badge&logo=prettier&logoColor=black" />
-  <img src="https://img.shields.io/badge/Rancher-0075A8?style=for-the-badge&logo=rancher&logoColor=white" />
-  <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</p>
-
----
-
-### Stats GitHub
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=mfr4y&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/mfr4y/mfr4y/master/github-metrics.svg" />
-</p>
-
----
-
-### Me contacter
-
-<p align="left">
-  <a href="https://instagram.com/mfr4y_" target="_blank">
-    <img src="https://skillicons.dev/icons?i=instagram" height="40" />
-  </a>
-</p>
-
----
-
-### Me soutenir
-
-<p align="left">
-  <a href="https://donate.stripe.com/6oE9Ci2CN2c9cPm002" target="_blank">
-    <img src="https://img.shields.io/badge/💜%20Support%20me-Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white" />
-  </a>
-</p>
-
-![visitors](https://komarev.com/ghpvc/?username=mfr4y)
+[Site d'Ingency](https://ingency.fr) · [LinkedIn](https://www.linkedin.com/in/mfray/) · [E-mail](mailto:contact@ingency.fr) · [Instagram](https://instagram.com/mfr4y_) · [Soutenir mon travail](https://donate.stripe.com/6oE9Ci2CN2c9cPm002)
